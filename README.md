@@ -1,2 +1,2 @@
-# Graphic-Design
-I designed Eye catches High CTR Thumbnail
+# Graphic-Design & Editing Videos
+Creative Graphic Designer and Professional Video Editor specializing in eye-catching YouTube thumbnails, social media graphics, banners, logos, and engaging video content. Skilled in modern visual design, long-form and short-form video editing, smooth transitions, storytelling, color correction, and sound design. Passionate about creating high-quality, professional visuals that strengthen brand identity, capture attention, and engage audiences.
